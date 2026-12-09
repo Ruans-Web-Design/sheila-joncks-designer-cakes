@@ -1,0 +1,116 @@
+import { ArrowUpRight, MapPin } from "lucide-react";
+import { Link } from "wouter";
+import { Action, cakes, Enquire, photo, Spark, TextLink } from "../components/cake-site";
+const featured = [
+  { ...cakes[1], label: "Kids’ Cakes" },
+  { ...cakes[3], label: "Milestone Cakes" },
+  { ...cakes[2], label: "Celebration Cakes" },
+];
+export default function Home() {
+  return (
+    <>
+      <section className="hero">
+        <div className="wrap hero-grid">
+          <div className="hero-copy">
+            <p className="eyebrow marker">
+              <span /> Bespoke cakes · George, South Africa
+            </p>
+            <h1>
+              Custom cakes for <em>your kind of celebration.</em>
+            </h1>
+            <p className="lede">
+              From a child’s favourite character to a big milestone, Sheila designs cakes around the
+              people you’re celebrating.
+            </p>
+            <div className="actions">
+              <Action href="/contact">Enquire about a cake</Action>
+              <Action href="/gallery" secondary>
+                Explore the gallery
+              </Action>
+            </div>
+            <p className="hero-location">
+              <MapPin size={15} strokeWidth={1.7} /> Designed by Sheila Jonck in George, Western
+              Cape
+            </p>
+          </div>
+          <figure className="hero-photo">
+            <div className="hero-frame">
+              <img src={photo("gold")} alt={cakes[0].alt} fetchPriority="high" />
+            </div>
+            <div className="photo-stamp" aria-hidden="true">
+              <span>ONE OF A KIND</span>
+              <Spark />
+              <span>MADE FOR YOU</span>
+            </div>
+            <Spark className="photo-spark" />
+            <figcaption>
+              <span>01 / FROM THE CAKE GALLERY</span>
+              <span>Hello, 40</span>
+            </figcaption>
+          </figure>
+        </div>
+      </section>
+      <div className="occasion-band">
+        <div className="wrap">
+          <span>Birthdays</span>
+          <Spark />
+          <span>Matric farewells</span>
+          <Spark />
+          <span>Big milestones</span>
+          <Spark />
+          <span>Special occasions</span>
+        </div>
+      </div>
+      <section className="wrap section featured">
+        <div className="section-head">
+          <div>
+            <p className="eyebrow">
+              <Spark /> From the gallery
+            </p>
+            <h2>
+              A cake for every <em>occasion.</em>
+            </h2>
+          </div>
+          <TextLink href="/gallery">See all cakes</TextLink>
+        </div>
+        <div className="cake-grid">
+          {featured.map((c) => (
+            <Link
+              key={c.id}
+              href={`/gallery?category=${encodeURIComponent(c.cat)}`}
+              className="cake-card"
+            >
+              <div className={`cake-image ${c.id}`}>
+                <img src={photo(c.id)} alt={c.alt} loading="lazy" />
+              </div>
+              <span className="cake-caption">
+                <span>{c.label}</span>
+                <ArrowUpRight size={19} />
+              </span>
+            </Link>
+          ))}
+        </div>
+      </section>
+      <section className="studio">
+        <div className="wrap studio-inner">
+          <img src={photo("floral")} alt={cakes[4].alt} loading="lazy" />
+          <div>
+            <p className="eyebrow">
+              <Spark /> The cake maker
+            </p>
+            <h2>
+              Meet <em>Sheila.</em>
+            </h2>
+            <p>
+              Sheila Jonck is a cake designer in George. Whether you have a clear design in mind or
+              just a theme you love, she’ll help turn it into a cake that feels right for your
+              celebration.
+            </p>
+            <TextLink href="/about">Get to know Sheila</TextLink>
+          </div>
+        </div>
+      </section>
+      <Enquire />
+    </>
+  );
+}

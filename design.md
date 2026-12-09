@@ -1,0 +1,7 @@
+# Sheila Jonck’s Designer Cakes
+
+## Direction
+An editorial cake portfolio: ivory paper (#fbf7ef), near-black plum ink (#302224), raspberry wine (#792e47), and restrained rose (#f2e2df). A maker’s studio rather than a bakery storefront. Real cake photography leads the design. Fraunces for large expressive headlines and wordmark; DM Sans for everyday text and spaced small-cap labels. Content uses a 1280px max width and section whitespace, thin taupe dividers, and mostly square corners. Use fine line arcs and spark ornament as quiet accents. No decorative stock photo should be represented as Sheila's work.
+
+## Pages and interactions
+Home pairs a split editorial hero with an occasion gallery, studio intro, and enquiry callout. About tells Sheila’s story. Gallery uses filters and a keyboard-accessible native photo dialog. Testimonials link to public customer reviews; no invented quotes. Contact lists verified public details, directions, an enquiry builder that opens WhatsApp (nothing submitted to this site), and helpful order guidance. The WhatsApp button stays fixed on all routes. Mobile has stacked layouts, usable tap targets, and collapsible navigation. Focus states, alt text, and reduced motion are supported. No custom API or database.
