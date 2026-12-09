@@ -1,6 +1,14 @@
 import { ArrowUpRight, MapPin } from "lucide-react";
 import { Link } from "wouter";
-import { Action, cakes, Enquire, photo, Spark, TextLink } from "../components/cake-site";
+import {
+  Action,
+  cakes,
+  Enquire,
+  photo,
+  Spark,
+  studioCake,
+  TextLink,
+} from "../components/cake-site";
 const featured = [
   { ...cakes[1], label: "Kids’ Cakes" },
   { ...cakes[3], label: "Milestone Cakes" },
@@ -93,7 +101,7 @@ export default function Home() {
       </section>
       <section className="studio">
         <div className="wrap studio-inner">
-          <img src={photo("floral")} alt={cakes[4].alt} loading="lazy" />
+          <img src={photo(studioCake.id)} alt={studioCake.alt} loading="lazy" />
           <div>
             <p className="eyebrow">
               <Spark /> The cake maker

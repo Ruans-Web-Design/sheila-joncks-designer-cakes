@@ -1,6 +1,14 @@
 import { ArrowUpRight, MapPinned, MessageSquareQuote } from "lucide-react";
 import { FaFacebookF } from "react-icons/fa";
-import { Enquire, External, Intro, listing, reviews, Spark } from "../components/cake-site";
+import {
+  Enquire,
+  External,
+  GoogleReviewCard,
+  Intro,
+  listing,
+  reviews,
+  Spark,
+} from "../components/cake-site";
 export default function Testimonials() {
   return (
     <>
@@ -10,6 +18,9 @@ export default function Testimonials() {
         italic="we bake for."
         copy="Read customer feedback and recommendations on Sheila’s public business profiles."
       />
+      <section className="wrap review-prompt">
+        <GoogleReviewCard />
+      </section>
       <section className="wrap section review-section">
         <article className="review-feature">
           <p className="eyebrow">
@@ -38,13 +49,13 @@ export default function Testimonials() {
           </article>
           <article>
             <MessageSquareQuote size={24} strokeWidth={1.5} />
-            <h2>Ordered a cake?</h2>
+            <h2>Prefer Facebook?</h2>
             <p>
               Share your experience to help other customers decide what to order for their own
               celebrations.
             </p>
             <External href={reviews} className="text-link">
-              Leave a recommendation <ArrowUpRight size={17} />
+              Review us on Facebook <ArrowUpRight size={17} />
             </External>
           </article>
         </div>

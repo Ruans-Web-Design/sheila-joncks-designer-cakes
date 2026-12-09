@@ -1,5 +1,5 @@
 import { CakeSlice, Heart, Palette } from "lucide-react";
-import { cakes, Enquire, Intro, photo, Spark, TextLink } from "../components/cake-site";
+import { Enquire, Intro, photo, Spark, studioCake, TextLink } from "../components/cake-site";
 export default function About() {
   return (
     <>
@@ -10,7 +10,7 @@ export default function About() {
         copy="A custom cake studio in George, Western Cape, for celebrations big and small."
       />
       <section className="wrap section studio-inner about-story">
-        <img src={photo("floral")} alt={cakes[4].alt} />
+        <img src={photo(studioCake.id)} alt={studioCake.alt} />
         <div>
           <p className="eyebrow">
             <Spark /> Sheila’s story

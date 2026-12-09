@@ -4,4 +4,6 @@
 - Telephone and WhatsApp: +27 84 384 9297, supplied by the requester and also posted by the business: https://www.facebook.com/shielajonck/posts/1491055723137721/. Do not reuse the unrelated number in a cross-post from another business. The address and trading hours on the older Wix site are not reused.
 - Google listing: https://share.google/YUagoiio5FvHEF1fc
 - Background and original cake images (chocolate, berry, candy, Minnie): https://014max777.wixsite.com/sheilajoncksdesign-1
-- Cake photos: floral from the Facebook page profile, gold from https://www.facebook.com/shielajonck/posts/1491055723137721/, butterfly from https://www.facebook.com/shielajonck/posts/1317351083841520/, matric from https://www.facebook.com/shielajonck/posts/941385588104740/.
+- Cake photos: gold from https://www.facebook.com/shielajonck/posts/1491055723137721/, butterfly from https://www.facebook.com/shielajonck/posts/1317351083841520/, matric from https://www.facebook.com/shielajonck/posts/941385588104740/.
+
+- Google Maps listing for the review CTA: https://www.google.com/maps?cid=6274613242422610487. The direct review link prompts signed-out visitors to sign in to Google before reviewing.

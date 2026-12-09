@@ -6,6 +6,7 @@ import {
   directions,
   External,
   facebook,
+  GoogleReviewCard,
   Intro,
   phone,
   Spark,
@@ -159,6 +160,9 @@ export default function Contact() {
             </p>
           )}
         </form>
+      </section>
+      <section className="wrap review-prompt contact-review">
+        <GoogleReviewCard />
       </section>
       <section className="faq">
         <div className="wrap section faq-inner">

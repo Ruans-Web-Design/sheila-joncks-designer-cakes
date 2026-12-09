@@ -1,11 +1,21 @@
 import { useEffect, useState, type ReactNode } from "react";
-import { ArrowRight, ArrowUpRight, CakeSlice, MapPin, Menu, X } from "lucide-react";
+import {
+  ArrowRight,
+  ArrowUpRight,
+  CakeSlice,
+  MapPin,
+  MessageSquareQuote,
+  Menu,
+  X,
+} from "lucide-react";
 import { FaWhatsapp, FaFacebookF } from "react-icons/fa";
 import { Link, useLocation } from "wouter";
 
 export const facebook = "https://www.facebook.com/shielajonck/";
 export const reviews = `${facebook}reviews/`;
-export const listing = "https://share.google/YUagoiio5FvHEF1fc";
+export const listing = "https://www.google.com/maps?cid=6274613242422610487";
+export const writeReview =
+  "https://search.google.com/local/writereview?placeid=ChIJ00mehE4F1h0RN8qP6X_nE1c";
 export const directions =
   "https://www.google.com/maps/dir/?api=1&destination=140+Merriman+Street%2C+George%2C+6529%2C+South+Africa";
 export const phone = "+27 84 384 9297";
@@ -45,12 +55,6 @@ export const cakes = [
     alt: "Green drip cake with golden decorations and a matric farewell topper",
   },
   {
-    id: "floral",
-    title: "A floral finish",
-    cat: "Celebrations",
-    alt: "Pale frosted cake with white flowers and lilac accents",
-  },
-  {
     id: "candy",
     title: "Candyland colour",
     cat: "Kids’ cakes",
@@ -69,6 +73,7 @@ export const cakes = [
     alt: "Minnie Mouse character cake with a red bow and red lettering",
   },
 ];
+export const studioCake = cakes[2];
 export const photo = (id: string) => `${import.meta.env.BASE_URL}images/${id}.webp`;
 export function Spark({ className = "" }: { className?: string }) {
   return (
@@ -269,5 +274,25 @@ export function TextLink({ href, children }: { href: string; children: ReactNode
       {children}
       <ArrowRight size={17} />
     </Link>
+  );
+}
+
+export function GoogleReviewCard() {
+  return (
+    <article className="google-review-card">
+      <div>
+        <p className="eyebrow">
+          <MessageSquareQuote size={17} /> Google reviews
+        </p>
+        <h2>Ordered a cake from Sheila?</h2>
+        <p>
+          Tell us how it went. Your honest feedback helps other customers planning a celebration in
+          George.
+        </p>
+      </div>
+      <External className="button button-primary" href={writeReview}>
+        Leave a Google review <ArrowUpRight size={17} />
+      </External>
+    </article>
   );
 }

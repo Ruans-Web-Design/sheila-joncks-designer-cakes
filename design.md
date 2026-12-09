@@ -5,3 +5,6 @@ An editorial cake portfolio: ivory paper (#fbf7ef), near-black plum ink (#302224
 
 ## Pages and interactions
 Home pairs a split editorial hero with an occasion gallery, studio intro, and enquiry callout. About tells Sheila’s story. Gallery uses filters and a keyboard-accessible native photo dialog. Testimonials link to public customer reviews; no invented quotes. Contact lists verified public details, directions, an enquiry builder that opens WhatsApp (nothing submitted to this site), and helpful order guidance. The WhatsApp button stays fixed on all routes. Mobile has stacked layouts, usable tap targets, and collapsible navigation. Focus states, alt text, and reduced motion are supported. No custom API or database.
+
+## Review requests
+The Testimonials and Contact pages invite all past customers to leave an honest Google review. Keep the primary review button distinct from cake enquiries, and never display a testimonial unless the original author, wording and source can be verified.
