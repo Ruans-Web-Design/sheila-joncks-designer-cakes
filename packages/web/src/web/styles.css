@@ -1281,3 +1281,12 @@ summary {
     gap: 18px;
   }
 }
+
+.footer-credit {
+  color: inherit;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.footer-credit:focus-visible {
+  outline-color: #f4d8d9;
+}

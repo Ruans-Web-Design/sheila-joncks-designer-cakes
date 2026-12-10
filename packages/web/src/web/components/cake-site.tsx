@@ -254,6 +254,12 @@ export function Layout({ children }: { children: ReactNode }) {
           </div>
           <div className="footer-end">
             <span>© {new Date().getFullYear()} Sheila Jonck’s Designer Cakes</span>
+            <External
+              className="footer-credit"
+              href="https://ruans-web-design.github.io/garden-route-digital/"
+            >
+              Created by Garden Route Digital
+            </External>
             <span>
               <MapPin size={14} /> George, South Africa
             </span>
