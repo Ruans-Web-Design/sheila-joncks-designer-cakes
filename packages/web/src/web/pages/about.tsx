@@ -16,7 +16,7 @@ export default function About() {
             <Spark /> Sheila’s story
           </p>
           <h2>
-            From your idea <em>to the cake table.</em>
+            From Your Idea <em>to the Cake Table.</em>
           </h2>
           <p>
             Sheila Jonck started her cake business in 2000. Her speciality is custom design, from
@@ -31,13 +31,14 @@ export default function About() {
           <TextLink href="/gallery">See Sheila’s work</TextLink>
         </div>
       </section>
-      <section className="about-details">
+      <section className="about-details" aria-labelledby="cake-details">
         <div className="wrap section three-details">
+          <h2 id="cake-details">What to Expect</h2>
           {[
-            [Palette, "Designed around you", "Share your theme, colours or a favourite character."],
+            [Palette, "Designed Around You", "Share your theme, colours or a favourite character."],
             [
               CakeSlice,
-              "Sized for the occasion",
+              "Sized for the Occasion",
               "Tell Sheila how many guests you’re planning to serve.",
             ],
             [Heart, "Made in George", "Arrange collection details directly with Sheila."],

@@ -1,4 +1,5 @@
-import { cp, mkdir, readFile, writeFile } from "node:fs/promises";
+import { mkdir, readFile, writeFile } from "node:fs/promises";
+import { canonicalUrl, pageSeo, withSeo } from "../packages/web/src/web/lib/site-seo";
 
 const root = new URL("../", import.meta.url).pathname;
 const cwd = `${root}packages/web`;
@@ -18,10 +19,18 @@ const build = Bun.spawn(
 );
 if (await build.exited) process.exit(1);
 const docs = `${root}docs`;
-const page = await readFile(`${docs}/index.html`);
-for (const route of ["about", "gallery", "testimonials", "contact"]) {
-  await mkdir(`${docs}/${route}`, { recursive: true });
-  await writeFile(`${docs}/${route}/index.html`, page);
+const home = await readFile(`${docs}/index.html`, "utf8");
+const routes = Object.keys(pageSeo);
+for (const route of routes.filter((route) => route !== "/")) {
+  await mkdir(`${docs}${route}`, { recursive: true });
+  await writeFile(`${docs}${route}/index.html`, withSeo(home, route));
 }
-await cp(`${docs}/index.html`, `${docs}/404.html`);
+await writeFile(`${docs}/404.html`, withSeo(home, "/404.html"));
+await writeFile(`${docs}/sitemap.xml`, [
+  '<?xml version="1.0" encoding="UTF-8"?>',
+  '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">',
+  ...routes.map((route) => `  <url><loc>${canonicalUrl(route)}</loc></url>`),
+  '</urlset>',
+  '',
+].join("\n"));
 await writeFile(`${docs}/.nojekyll`, "");

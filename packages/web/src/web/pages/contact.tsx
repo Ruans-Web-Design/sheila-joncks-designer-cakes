@@ -46,8 +46,8 @@ export default function Contact() {
     <>
       <Intro
         tag="Contact & cake enquiries"
-        title="Let’s talk"
-        italic="cake."
+        title="Let’s Talk"
+        italic="Cake."
         copy="Tell Sheila about your celebration to check availability and get a quote."
       />
       <section className="wrap section contact-grid">
@@ -55,7 +55,7 @@ export default function Contact() {
           <p className="eyebrow">
             <Spark /> Contact details
           </p>
-          <h2>Get in touch.</h2>
+          <h2>Get in Touch.</h2>
           <div className="contact-method">
             <FaWhatsapp />
             <div>
@@ -103,7 +103,7 @@ export default function Contact() {
         </div>
         <form className="form" onSubmit={submit}>
           <p className="eyebrow">Your cake enquiry</p>
-          <h2>Tell us what you have in mind.</h2>
+          <h2>Tell Us What You Have in Mind.</h2>
           <div className="fields">
             <label>
               Your name <span>*</span>
@@ -171,7 +171,7 @@ export default function Contact() {
               <Spark /> Good to know
             </p>
             <h2>
-              Before you <em>order.</em>
+              Before You <em>Order.</em>
             </h2>
           </div>
           <div>

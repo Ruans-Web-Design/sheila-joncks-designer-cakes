@@ -22,8 +22,8 @@ export default function App() {
             <Route>
               <Intro
                 tag="Page not found"
-                title="This page’s gone"
-                italic="missing."
+                title="This Page’s Gone"
+                italic="Missing."
                 copy="You can still browse Sheila’s cakes or return to the home page."
               />
               <div className="wrap section">

@@ -17,10 +17,11 @@ export default function Gallery() {
       <Intro
         tag="The cake gallery"
         title="Made to"
-        italic="celebrate."
+        italic="Celebrate."
         copy="Browse a selection of Sheila’s cakes, from playful party themes to milestone centrepieces."
       />
-      <section className="wrap section gallery">
+      <section className="wrap section gallery" aria-labelledby="cake-gallery">
+        <h2 id="cake-gallery" className="sr-only">Browse Cake Designs</h2>
         <div className="filters" aria-label="Filter cakes">
           {filters.map((f) => (
             <button

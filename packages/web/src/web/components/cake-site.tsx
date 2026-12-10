@@ -10,6 +10,8 @@ import {
 } from "lucide-react";
 import { FaWhatsapp, FaFacebookF } from "react-icons/fa";
 import { Link, useLocation } from "wouter";
+import { applyPageSeo } from "../lib/apply-page-seo";
+import { normalizeRoute } from "../lib/site-seo";
 
 export const facebook = "https://www.facebook.com/shielajonck/";
 export const reviews = `${facebook}reviews/`;
@@ -163,7 +165,7 @@ export function Enquire() {
             <Spark /> Made for your moment
           </p>
           <h2>
-            What are we <em>celebrating?</em>
+            What Are We <em>Celebrating?</em>
           </h2>
           <p>
             Tell Sheila what you have in mind. A date, a theme and a rough guest count are a great
@@ -180,11 +182,7 @@ export function Layout({ children }: { children: ReactNode }) {
   const [open, setOpen] = useState(false);
   useEffect(() => {
     if (!window.location.hash) window.scrollTo(0, 0);
-    const page = nav.find(([, url]) => url === path)?.[0];
-    document.title =
-      page && page !== "Home"
-        ? `${page} | Sheila Jonck’s Designer Cakes`
-        : "Sheila Jonck’s Designer Cakes | Custom Cakes in George";
+    applyPageSeo(path);
   }, [path]);
   return (
     <>
@@ -210,7 +208,7 @@ export function Layout({ children }: { children: ReactNode }) {
                 key={href}
                 href={href}
                 onClick={() => setOpen(false)}
-                aria-current={path === href ? "page" : undefined}
+                aria-current={normalizeRoute(path) === href ? "page" : undefined}
               >
                 {title}
               </Link>
@@ -290,7 +288,7 @@ export function GoogleReviewCard() {
         <p className="eyebrow">
           <MessageSquareQuote size={17} /> Google reviews
         </p>
-        <h2>Ordered a cake from Sheila?</h2>
+        <h2>Ordered a Cake from Sheila?</h2>
         <p>
           Tell us how it went. Your honest feedback helps other customers planning a celebration in
           George.

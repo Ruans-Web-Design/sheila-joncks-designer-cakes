@@ -24,7 +24,7 @@ export default function Home() {
               <span /> Bespoke cakes · George, South Africa
             </p>
             <h1>
-              Custom cakes for <em>your kind of celebration.</em>
+              Custom Cakes for <em>Your Kind of Celebration.</em>
             </h1>
             <p className="lede">
               From a child’s favourite character to a big milestone, Sheila designs cakes around the
@@ -76,7 +76,7 @@ export default function Home() {
               <Spark /> From the gallery
             </p>
             <h2>
-              A cake for every <em>occasion.</em>
+              A Cake for Every <em>Occasion.</em>
             </h2>
           </div>
           <TextLink href="/gallery">See all cakes</TextLink>

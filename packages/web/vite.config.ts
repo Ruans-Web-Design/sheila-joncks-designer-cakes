@@ -6,6 +6,7 @@ import runableAnalyticsPlugin from "./vite/__plugins/runable-analytics-plugin";
 import honoDevPlugin from "./vite/__plugins/hono-dev-plugin";
 import assetOptimizerPlugin from "./vite/__plugins/asset-optimizer-plugin";
 import ports from "../../__ports.cjs";
+import { withSeo } from "./src/web/lib/site-seo.ts";
 
 const root = path.resolve(__dirname, "../..");
 
@@ -24,6 +25,7 @@ export default defineConfig(({ mode }) => {
       runableAnalyticsPlugin(),
       tailwind(),
       assetOptimizerPlugin(),
+      { name: "cake-site-seo", transformIndexHtml: (html) => withSeo(html, "/") },
     ],
     resolve: {
       alias: {

@@ -14,8 +14,8 @@ export default function Testimonials() {
     <>
       <Intro
         tag="Testimonials"
-        title="From the people"
-        italic="we bake for."
+        title="From the People"
+        italic="We Bake For."
         copy="Read customer feedback and recommendations on Sheila’s public business profiles."
       />
       <section className="wrap review-prompt">
@@ -23,9 +23,9 @@ export default function Testimonials() {
       </section>
       <section className="wrap section review-section">
         <article className="review-feature">
-          <p className="eyebrow">
-            <Spark /> Facebook recommendations
-          </p>
+          <h2 className="eyebrow">
+            <Spark /> Facebook Recommendations
+          </h2>
           <div className="review-number">
             86<span>%</span>
           </div>
@@ -41,7 +41,7 @@ export default function Testimonials() {
         <div className="review-side">
           <article>
             <MapPinned size={24} strokeWidth={1.5} />
-            <h2>Find us on Google</h2>
+            <h2>Find Us on Google</h2>
             <p>Open Sheila’s business profile to see the latest reviews and listing details.</p>
             <External href={listing} className="text-link">
               Open Google listing <ArrowUpRight size={17} />
