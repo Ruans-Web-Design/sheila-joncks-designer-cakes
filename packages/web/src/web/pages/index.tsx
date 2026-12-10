@@ -119,7 +119,7 @@ export default function Home() {
             <p>
               Describe your cake or send Sheila example photos and tell her which ingredients you’d
               like. There’s no set price: each quote depends on the cake’s size, ingredients and
-              design work.
+              design work. Delivery and collection are both available; confirm the details with Sheila.
             </p>
             <div className="trust-links">
               <TextLink href="/about">Meet Sheila and see how to order</TextLink>

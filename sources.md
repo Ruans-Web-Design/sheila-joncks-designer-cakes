@@ -10,3 +10,4 @@
 
 - Founding year and founder: the business’s earlier website states that Sheila Jonck founded the business in 2000: https://014max777.wixsite.com/sheilajoncksdesign-1. The legacy address is not used. The public Instagram account also corroborates the current contact number and Merriman Street address: https://www.instagram.com/sheilajonck/.
 - Ten additional portfolio images were provided by the requester. The WebP copies use descriptive filenames and strip the original image metadata.
+- Availability of cake delivery as well as collection was confirmed by the requester. Delivery areas, fees and schedules are not stated; customers are asked to confirm details directly with Sheila.

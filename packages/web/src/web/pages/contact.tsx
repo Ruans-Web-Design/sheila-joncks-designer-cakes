@@ -26,8 +26,8 @@ const faqs = [
     "There’s no set price. Sheila quotes each cake individually based on its size, your choice of ingredients and the design work involved.",
   ],
   [
-    "How do I confirm my order and collection?",
-    "Confirm your quote, date and collection arrangements directly with Sheila. Sending an enquiry does not reserve your date.",
+    "Can I have my cake delivered?",
+    "Yes. Share your delivery address and event date so Sheila can confirm availability and any delivery fee. If you’d rather collect, confirm a pickup time and location with her. Sending an enquiry does not reserve your date.",
   ],
 ];
 export default function Contact() {
@@ -91,7 +91,7 @@ export default function Contact() {
                 Get directions <ArrowUpRight size={15} />
               </External>
               <p className="muted">
-                Please confirm your pickup arrangements with Sheila before visiting.
+                Delivery and collection are available. Confirm delivery details or arrange a pickup time with Sheila.
               </p>
             </div>
           </div>
@@ -162,7 +162,7 @@ export default function Contact() {
             <FaWhatsapp size={19} /> Continue to WhatsApp <ArrowUpRight size={16} />
           </button>
           <p className="form-note">
-            Your details open as a draft in WhatsApp. You can attach example photos there before sending.
+            In WhatsApp, you can attach example photos and add your address if you’d like delivery. Review your draft before sending.
           </p>
           {draft && (
             <p role="status" className="draft">

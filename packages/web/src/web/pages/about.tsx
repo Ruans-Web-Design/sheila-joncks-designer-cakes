@@ -27,8 +27,8 @@ const orderSteps = [
   },
   {
     icon: Heart,
-    title: "Arrange Collection",
-    text: "Confirm a collection time and address with Sheila before you travel. Ask how to transport and store your cake if you’ll be serving it later.",
+    title: "Arrange Delivery or Collection",
+    text: "Let Sheila know whether you’d like your cake delivered or prefer to collect it. For delivery, share the address so she can confirm availability and any delivery fee. For collection, confirm the time and pickup location before you travel.",
   },
 ];
 

@@ -8,7 +8,7 @@ export const pageSeo = {
   },
   "/about": {
     title: `Meet Sheila, Cake Designer in George | ${businessName}`,
-    description: "Meet Sheila Jonck, who founded her custom cake business in George in 2000. See examples of her designs and learn how to enquire, get a quote and arrange collection.",
+    description: "Meet Sheila Jonck, who founded her custom cake business in George in 2000. See examples of her designs and learn how to enquire, get a quote and arrange delivery or collection.",
   },
   "/gallery": {
     title: `Custom Cake Gallery | ${businessName}`,
@@ -20,7 +20,7 @@ export const pageSeo = {
   },
   "/contact": {
     title: `Contact and Cake Enquiries | ${businessName}`,
-    description: "Ask Sheila Jonck about availability and a quote for a custom cake. Get in touch on WhatsApp or by phone and arrange collection in George.",
+    description: "Ask Sheila Jonck about availability and a quote for a custom cake. Get in touch on WhatsApp or by phone to arrange delivery or collection.",
   },
 };
 
