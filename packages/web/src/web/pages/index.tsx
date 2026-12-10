@@ -4,15 +4,18 @@ import {
   Action,
   cakes,
   Enquire,
+  External,
+  listing,
   photo,
+  portfolio,
   Spark,
   studioCake,
   TextLink,
 } from "../components/cake-site";
 const featured = [
-  { ...cakes[1], label: "Kids’ Cakes" },
+  { ...portfolio.woodlandDoor, label: "Kids’ Cakes" },
   { ...cakes[3], label: "Milestone Cakes" },
-  { ...cakes[2], label: "Celebration Cakes" },
+  { ...portfolio.blueFloral, label: "Celebration Cakes" },
 ];
 export default function Home() {
   return (
@@ -37,8 +40,7 @@ export default function Home() {
               </Action>
             </div>
             <p className="hero-location">
-              <MapPin size={15} strokeWidth={1.7} /> Designed by Sheila Jonck in George, Western
-              Cape
+              <MapPin size={15} strokeWidth={1.7} /> Designed by Sheila Jonck in George, Western Cape · Est. 2000
             </p>
           </div>
           <figure className="hero-photo">
@@ -81,7 +83,7 @@ export default function Home() {
           </div>
           <TextLink href="/gallery">See all cakes</TextLink>
         </div>
-        <div className="cake-grid">
+        <div className="cake-grid featured-grid">
           {featured.map((c) => (
             <Link
               key={c.id}
@@ -110,11 +112,21 @@ export default function Home() {
               Meet <em>Sheila.</em>
             </h2>
             <p>
-              Sheila Jonck is a cake designer in George. Whether you have a clear design in mind or
-              just a theme you love, she’ll help turn it into a cake that feels right for your
-              celebration.
+              Sheila Jonck started her cake business in George in 2000. Her gallery shows how
+              different each brief can be: a woodland scene with a tiny door for a child’s party,
+              or white tiers with deep blue flowers for a celebration.
             </p>
-            <TextLink href="/about">Get to know Sheila</TextLink>
+            <p>
+              Describe your cake or send Sheila example photos and tell her which ingredients you’d
+              like. There’s no set price: each quote depends on the cake’s size, ingredients and
+              design work.
+            </p>
+            <div className="trust-links">
+              <TextLink href="/about">Meet Sheila and see how to order</TextLink>
+              <External href={listing} className="text-link">
+                Read reviews on Google <ArrowUpRight size={17} />
+              </External>
+            </div>
           </div>
         </div>
       </section>

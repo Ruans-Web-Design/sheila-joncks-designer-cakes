@@ -19,11 +19,15 @@ const faqs = [
   ],
   [
     "Can I send an inspiration photo?",
-    "Yes. Attach a reference photo after opening WhatsApp, and say what you like about the colours, theme or decorations.",
+    "Yes. Describe the cake you want or attach example photos in WhatsApp. Let Sheila know which colours, shapes or decorations you like.",
   ],
   [
-    "How do I confirm price and collection?",
-    "Sheila will confirm your quote and collection arrangements directly. Sending an enquiry does not reserve your date.",
+    "How much does a custom cake cost?",
+    "There’s no set price. Sheila quotes each cake individually based on its size, your choice of ingredients and the design work involved.",
+  ],
+  [
+    "How do I confirm my order and collection?",
+    "Confirm your quote, date and collection arrangements directly with Sheila. Sending an enquiry does not reserve your date.",
   ],
 ];
 export default function Contact() {
@@ -37,7 +41,7 @@ export default function Contact() {
           new Date(date + "T00:00:00Z"),
         )
       : "To be confirmed";
-    const message = `Hi Sheila! My name is ${f.get("name")}. I’d like to enquire about a custom cake.\n\nOccasion: ${f.get("occasion")}\nEvent date: ${formatted}\nServings: ${f.get("servings") || "Not sure yet"}\nDesign ideas: ${f.get("ideas") || "I’d love to discuss options."}\n\nCould you let me know your availability and what you’d need for a quote?`;
+    const message = `Hi Sheila! My name is ${f.get("name")}. I’d like to enquire about a custom cake.\n\nOccasion: ${f.get("occasion")}\nEvent date: ${formatted}\nServings: ${f.get("servings") || "Not sure yet"}\nDesign ideas: ${f.get("ideas") || "I’d love to discuss options."}\nPreferred flavours and ingredients: ${f.get("ingredients") || "Open to suggestions"}\n\nCould you let me know your availability and what you’d need for a quote?`;
     const url = whatsapp(message);
     setDraft(url);
     window.open(url, "_blank", "noopener,noreferrer");
@@ -48,7 +52,7 @@ export default function Contact() {
         tag="Contact & cake enquiries"
         title="Let’s Talk"
         italic="Cake."
-        copy="Tell Sheila about your celebration to check availability and get a quote."
+        copy="Describe the cake you want or send examples on WhatsApp. Sheila will check availability and prepare a custom quote."
       />
       <section className="wrap section contact-grid">
         <div className="contact-info">
@@ -141,7 +145,16 @@ export default function Contact() {
                 name="ideas"
                 rows={4}
                 maxLength={1000}
-                placeholder="Colours, flavour ideas or anything Sheila should know…"
+                placeholder="Tell Sheila about the theme, colours or decorations you want…"
+              />
+            </label>
+            <label className="wide">
+              Preferred flavours and ingredients
+              <textarea
+                name="ingredients"
+                rows={3}
+                maxLength={500}
+                placeholder="e.g. chocolate sponge, raspberry filling or ingredients you’d like included or avoided"
               />
             </label>
           </div>
@@ -149,7 +162,7 @@ export default function Contact() {
             <FaWhatsapp size={19} /> Continue to WhatsApp <ArrowUpRight size={16} />
           </button>
           <p className="form-note">
-            Your details open as a draft in WhatsApp. Review the message there before sending.
+            Your details open as a draft in WhatsApp. You can attach example photos there before sending.
           </p>
           {draft && (
             <p role="status" className="draft">

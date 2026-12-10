@@ -31,6 +31,68 @@ export const nav = [
   ["Testimonials", "/testimonials"],
   ["Contact", "/contact"],
 ] as const;
+export const portfolio = {
+  teddyBaptism: {
+    id: "teddy-baptism",
+    title: "Teddy bear baptism cake",
+    cat: "Celebrations",
+    alt: "White and pale blue baptism cake with a teddy bear, tiny stars and a cross",
+  },
+  purpleFloral: {
+    id: "purple-floral",
+    title: "Lilac lilies",
+    cat: "Celebrations",
+    alt: "Lilac cake with purple lilies and a figure in a ruffled dress",
+  },
+  butterfly21st: {
+    id: "butterfly-21st",
+    title: "Butterfly 21st birthday",
+    cat: "Milestones",
+    alt: "Two-tier white and gold 21st birthday cake with blue and purple butterflies",
+  },
+  greenFortieth: {
+    id: "green-fortieth",
+    title: "Green and gold 40th",
+    cat: "Milestones",
+    alt: "Green and white 40th birthday cake with metallic green spheres and gold details",
+  },
+  bluePiped: {
+    id: "blue-piped-cake",
+    title: "Blue cake with piped swags",
+    cat: "Celebrations",
+    alt: "Pale blue rectangular cake with white piped swags and yellow flowers",
+  },
+  woodlandDoor: {
+    id: "woodland-door",
+    title: "Woodland doorway",
+    cat: "Kids’ cakes",
+    alt: "Tree-trunk cake with a tiny door, colourful flowers and bear figures",
+  },
+  pastelBears: {
+    id: "pastel-bears",
+    title: "Pastel bears and rainbow",
+    cat: "Kids’ cakes",
+    alt: "Pastel-striped cake with pink and blue bears, a rainbow and bright flowers",
+  },
+  football: {
+    id: "football-birthday",
+    title: "Football 39th birthday",
+    cat: "Milestones",
+    alt: "Red 39th birthday cake decorated with black and white footballs",
+  },
+  blueFloral: {
+    id: "blue-floral-tiers",
+    title: "Blue floral tiers",
+    cat: "Celebrations",
+    alt: "Three-tier white cake with deep blue flowers, piped texture and a gold topper",
+  },
+  character: {
+    id: "furry-character",
+    title: "Sculpted character cake",
+    cat: "Kids’ cakes",
+    alt: "Shaggy brown sculpted character cake with big eyes, round ears and a pink hat",
+  },
+};
 export const cakes = [
   {
     id: "gold",
@@ -74,6 +136,7 @@ export const cakes = [
     cat: "Kids’ cakes",
     alt: "Minnie Mouse character cake with a red bow and red lettering",
   },
+  ...Object.values(portfolio),
 ];
 export const studioCake = cakes[2];
 export const photo = (id: string) => `${import.meta.env.BASE_URL}images/${id}.webp`;

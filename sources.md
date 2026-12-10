@@ -7,3 +7,6 @@
 - Cake photos: gold from https://www.facebook.com/shielajonck/posts/1491055723137721/, butterfly from https://www.facebook.com/shielajonck/posts/1317351083841520/, matric from https://www.facebook.com/shielajonck/posts/941385588104740/.
 
 - Google Maps listing for the review CTA: https://www.google.com/maps?cid=6274613242422610487. The direct review link prompts signed-out visitors to sign in to Google before reviewing.
+
+- Founding year and founder: the business’s earlier website states that Sheila Jonck founded the business in 2000: https://014max777.wixsite.com/sheilajoncksdesign-1. The legacy address is not used. The public Instagram account also corroborates the current contact number and Merriman Street address: https://www.instagram.com/sheilajonck/.
+- Ten additional portfolio images were provided by the requester. The WebP copies use descriptive filenames and strip the original image metadata.

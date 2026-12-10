@@ -18,7 +18,7 @@ export default function Gallery() {
         tag="The cake gallery"
         title="Made to"
         italic="Celebrate."
-        copy="Browse a selection of Sheila’s cakes, from playful party themes to milestone centrepieces."
+        copy="Browse Sheila’s custom cakes, from sculpted characters and floral tiers to baptisms and milestone birthdays. Select any cake to see the full photo."
       />
       <section className="wrap section gallery" aria-labelledby="cake-gallery">
         <h2 id="cake-gallery" className="sr-only">Browse Cake Designs</h2>

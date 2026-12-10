@@ -8,11 +8,11 @@ export const pageSeo = {
   },
   "/about": {
     title: `Meet Sheila, Cake Designer in George | ${businessName}`,
-    description: "Meet Sheila Jonck, a cake designer in George, Western Cape, and learn how she turns your theme, colours or favourite character into a custom cake.",
+    description: "Meet Sheila Jonck, who founded her custom cake business in George in 2000. See examples of her designs and learn how to enquire, get a quote and arrange collection.",
   },
   "/gallery": {
     title: `Custom Cake Gallery | ${businessName}`,
-    description: "Browse Sheila Jonck’s custom cake designs in George, from colourful kids’ birthday cakes to elegant milestone and celebration cakes.",
+    description: "Browse Sheila Jonck’s cake portfolio in George, including woodland and character cakes, milestone birthdays, baptism cakes and floral tiers.",
   },
   "/testimonials": {
     title: `Customer Reviews | ${businessName}`,
@@ -30,6 +30,14 @@ const notFound = {
 };
 
 const image = new URL("images/gold.webp", siteUrl).href;
+const founder = {
+  "@type": "Person",
+  "@id": `${siteUrl}#sheila-jonck`,
+  name: "Sheila Jonck",
+  jobTitle: "Cake designer",
+  url: canonicalUrl("/about"),
+  worksFor: { "@id": `${siteUrl}#bakery` },
+};
 const bakery = {
   "@context": "https://schema.org",
   "@type": "Bakery",
@@ -38,6 +46,8 @@ const bakery = {
   url: siteUrl,
   image,
   telephone: "+27 84 384 9297",
+  foundingDate: "2000",
+  founder,
   address: {
     "@type": "PostalAddress",
     streetAddress: "140 Merriman Street, Eastern Ext",
@@ -48,6 +58,16 @@ const bakery = {
   },
   hasMap: "https://www.google.com/maps?cid=6274613242422610487",
   sameAs: ["https://www.facebook.com/shielajonck/"],
+};
+
+const about = {
+  "@context": "https://schema.org",
+  "@type": "AboutPage",
+  url: canonicalUrl("/about"),
+  name: pageSeo["/about"].title,
+  description: pageSeo["/about"].description,
+  mainEntity: founder,
+  about: { "@id": bakery["@id"] },
 };
 
 export function canonicalUrl(path: string) {
@@ -63,10 +83,11 @@ export function getSeo(path: string) {
   const page = Object.prototype.hasOwnProperty.call(pageSeo, route) ? pageSeo[route as keyof typeof pageSeo] : null;
   const { title, description } = page ?? notFound;
   const canonical = page ? canonicalUrl(route) : null;
+  const structuredData = route === "/" ? bakery : route === "/about" ? about : null;
   return {
     title,
     canonical,
-    schema: route === "/" ? JSON.stringify(bakery).replace(/</g, "\\u003c") : null,
+    schema: structuredData ? JSON.stringify(structuredData).replace(/</g, "\\u003c") : null,
     meta: [
       ["name", "description", description],
       ["name", "robots", page ? null : "noindex"],

@@ -584,6 +584,68 @@ summary {
   letter-spacing: 0.14em;
   margin-bottom: 6px;
 }
+/* Taller frames give the portrait portfolio photos room for their toppers. */
+.featured-grid .cake-image,
+.gallery .cake-image {
+  aspect-ratio: 3 / 4;
+}
+.cake-image.woodland-door img { object-position: center 82%; }
+.cake-image.pastel-bears img,
+.cake-image.football-birthday img,
+.cake-image.furry-character img { object-position: center 86%; }
+.cake-image.blue-floral-tiers img { object-position: center 78%; }
+.cake-image.purple-floral img { object-position: center 58%; }
+.cake-image.blue-piped-cake img { object-position: center 59%; }
+.cake-image.teddy-baptism img,
+.cake-image.butterfly-21st img,
+.cake-image.green-fortieth img { object-position: center 47%; }
+.trust-links {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  gap: 10px 22px;
+}
+.studio-inner .trust-links {
+  margin-top: 23px;
+}
+.studio-inner .trust-links .text-link {
+  margin-top: 0;
+}
+.about-portfolio-photos {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: clamp(6px, 1.2vw, 14px);
+}
+.about-story .about-portfolio img {
+  max-height: none;
+  aspect-ratio: 9 / 14;
+  object-position: center 45%;
+}
+.about-portfolio figcaption {
+  color: var(--muted);
+  font-size: 0.84rem;
+  margin-top: 9px;
+}
+.about-trust {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px 42px;
+}
+.about-trust p:not(.eyebrow) {
+  max-width: 52ch;
+  color: var(--muted);
+  margin-top: 12px;
+}
+.about-trust p:not(.eyebrow) a {
+  color: var(--wine);
+  text-decoration: underline;
+  white-space: nowrap;
+}
+.about-trust .trust-links {
+  flex-direction: column;
+}
 .studio {
   background: #f6ede4;
   padding-block: 72px;
