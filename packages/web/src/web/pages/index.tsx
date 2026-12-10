@@ -1,9 +1,9 @@
 import { ArrowUpRight, MapPin } from "lucide-react";
 import { Link } from "wouter";
+import { CakeEnquiryForm } from "../components/cake-enquiry-form";
 import {
   Action,
   cakes,
-  Enquire,
   External,
   listing,
   photo,
@@ -130,7 +130,16 @@ export default function Home() {
           </div>
         </div>
       </section>
-      <Enquire />
+      <section className="home-enquiry" aria-labelledby="home-enquiry-heading">
+        <div className="wrap section contact-grid">
+          <div className="contact-lead">
+            <p className="eyebrow"><Spark /> Made for your moment</p>
+            <h2 id="home-enquiry-heading">What Are We <em>Celebrating?</em></h2>
+            <p>Tell Sheila the date, how many guests you’re serving and what you’d like your cake to look and taste like.</p>
+          </div>
+          <CakeEnquiryForm />
+        </div>
+      </section>
     </>
   );
 }
