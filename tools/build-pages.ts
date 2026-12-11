@@ -23,7 +23,7 @@ const home = await readFile(`${docs}/index.html`, "utf8");
 const routes = Object.keys(pageSeo);
 for (const route of routes.filter((route) => route !== "/")) {
   await mkdir(`${docs}${route}`, { recursive: true });
-  await writeFile(`${docs}${route}/index.html`, withSeo(home, route));
+  await writeFile(`${docs}${route}/index.html`, withSeo(home, route).replace(/[\t ]+$/gm, ""));
 }
 await writeFile(`${docs}/404.html`, withSeo(home, "/404.html"));
 await writeFile(`${docs}/sitemap.xml`, [

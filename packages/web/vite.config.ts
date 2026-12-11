@@ -23,6 +23,16 @@ export default defineConfig(({ mode }) => {
       honoDevPlugin(),
       react(),
       runableAnalyticsPlugin(),
+      {
+        name: "sheila-analytics-consent-gate",
+        transformIndexHtml: {
+          order: "post",
+          handler: (html) => html.replace(
+            /<script\b(?=[^>]*\bdata-hostname=)(?=[^>]*\bdata-url=)[^>]*><\/script>/g,
+            (tag) => tag.replace(/\bsrc="[^"]*\/runable\.js"/, 'data-site-analytics="runable" type="text/plain"'),
+          ),
+        },
+      },
       tailwind(),
       assetOptimizerPlugin(),
       { name: "cake-site-seo", transformIndexHtml: (html) => withSeo(html, "/") },

@@ -12,6 +12,7 @@ import { FaWhatsapp, FaFacebookF } from "react-icons/fa";
 import { Link, useLocation } from "wouter";
 import { applyPageSeo } from "../lib/apply-page-seo";
 import { normalizeRoute } from "../lib/site-seo";
+import { AnalyticsConsent, openAnalyticsSettings } from "./analytics-consent";
 
 export const facebook = "https://www.facebook.com/shielajonck/";
 export const reviews = `${facebook}reviews/`;
@@ -301,6 +302,10 @@ export function Layout({ children }: { children: ReactNode }) {
                   {t}
                 </Link>
               ))}
+              <Link href="/privacy">Privacy Policy</Link>
+              <button type="button" className="footer-settings" onClick={openAnalyticsSettings}>
+                Analytics settings
+              </button>
             </div>
             <div>
               <p className="eyebrow">Get in touch</p>
@@ -327,6 +332,7 @@ export function Layout({ children }: { children: ReactNode }) {
           </div>
         </div>
       </footer>
+      <AnalyticsConsent />
       <External className="whatsapp" href={whatsapp()}>
         <FaWhatsapp size={23} aria-hidden="true" />
         <span>WhatsApp</span>

@@ -18,6 +18,10 @@ export const pageSeo = {
     title: `Customer Reviews | ${businessName}`,
     description: "Find public reviews of Sheila Jonck’s Designer Cakes in George on Google and Facebook, or share feedback about a cake you ordered.",
   },
+  "/privacy": {
+    title: `Privacy Policy | ${businessName}`,
+    description: "Learn how Sheila Jonck’s Designer Cakes handles optional website analytics and cake enquiries, and change your analytics preference.",
+  },
   "/contact": {
     title: `Contact and Cake Enquiries | ${businessName}`,
     description: "Ask Sheila Jonck about availability and a quote for a custom cake. Get in touch on WhatsApp or by phone to arrange delivery or collection.",

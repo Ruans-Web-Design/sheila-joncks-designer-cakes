@@ -7,6 +7,7 @@ import About from "./pages/about";
 import Gallery from "./pages/gallery";
 import Testimonials from "./pages/testimonials";
 import Contact from "./pages/contact";
+import Privacy from "./pages/privacy";
 
 export default function App() {
   return (
@@ -19,6 +20,7 @@ export default function App() {
             <Route path="/gallery" component={Gallery} />
             <Route path="/testimonials" component={Testimonials} />
             <Route path="/contact" component={Contact} />
+            <Route path="/privacy" component={Privacy} />
             <Route>
               <Intro
                 tag="Page not found"

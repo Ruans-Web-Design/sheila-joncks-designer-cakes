@@ -8,3 +8,5 @@ Home pairs a split editorial hero with an occasion gallery, studio intro, and en
 
 ## Review requests
 The Testimonials and Contact pages invite all past customers to leave an honest Google review. Keep the primary review button distinct from cake enquiries, and never display a testimonial unless the original author, wording and source can be verified.
+
+Analytics notice: compact paper-coloured panel with equally prominent choices, and a readable one-column privacy page. Browsing remains available without a choice.
