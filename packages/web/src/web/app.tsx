@@ -2,6 +2,7 @@ import { Route, Router, Switch } from "wouter";
 import { Provider } from "./components/provider";
 import { AgentFeedback } from "@runablehq/website-runtime";
 import { Action, Intro, Layout } from "./components/cake-site";
+import { CakeBoxReveal } from "./components/cake-box-reveal";
 import Home from "./pages/index";
 import About from "./pages/about";
 import Gallery from "./pages/gallery";
@@ -34,6 +35,7 @@ export default function App() {
             </Route>
           </Switch>
         </Layout>
+        <CakeBoxReveal />
         {import.meta.env.DEV && <AgentFeedback />}
       </Provider>
     </Router>

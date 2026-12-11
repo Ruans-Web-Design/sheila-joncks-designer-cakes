@@ -10,3 +10,5 @@ Home pairs a split editorial hero with an occasion gallery, studio intro, and en
 The Testimonials and Contact pages invite all past customers to leave an honest Google review. Keep the primary review button distinct from cake enquiries, and never display a testimonial unless the original author, wording and source can be verified.
 
 Analytics notice: compact paper-coloured panel with equally prominent choices, and a readable one-column privacy page. Browsing remains available without a choice.
+
+Homepage opening: an ivory cake box with a wine-coloured maker’s seal. The seal fades and four hinged paper flaps fold outward in perspective to reveal the actual homepage. Keep it under 1.5 seconds, once per tab session on direct homepage entry; skip for reduced motion or a page anchor, and dismiss immediately on interaction so navigation, enquiries and privacy controls stay accessible.

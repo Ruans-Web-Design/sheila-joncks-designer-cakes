@@ -1435,3 +1435,105 @@ summary {
 @media (max-width: 620px) {
   .analytics-banner { bottom: calc(68px + env(safe-area-inset-bottom)); }
 }
+
+.cake-box-reveal {
+  position: fixed;
+  inset: 0;
+  z-index: 90;
+  display: grid;
+  place-items: center;
+  overflow: hidden;
+  pointer-events: none;
+  animation: box-finish 1.32s linear both;
+}
+.cake-box-stage {
+  position: absolute;
+  inset: 0;
+  perspective: max(1550px, 175vw);
+}
+.cake-box-flap {
+  position: absolute;
+  backface-visibility: hidden;
+  animation: box-fold 950ms cubic-bezier(.55, .07, .22, 1) both;
+}
+.cake-box-top,
+.cake-box-bottom {
+  inset-inline: 0;
+  height: calc(25% + 2px);
+  animation-delay: 200ms;
+}
+.cake-box-top {
+  top: 0;
+  transform-origin: top;
+  --fold: rotateX(99deg);
+  clip-path: polygon(0 0, 100% 0, 50% 100%);
+  background: linear-gradient(180deg, #f6e9df, #d4b4ae);
+}
+.cake-box-bottom {
+  bottom: 0;
+  transform-origin: bottom;
+  --fold: rotateX(-99deg);
+  clip-path: polygon(50% 0, 100% 100%, 0 100%);
+  background: linear-gradient(0deg, #f3e1d8, #d4b4ae);
+}
+.cake-box-left,
+.cake-box-right {
+  inset-block: 0;
+  width: calc(50% + 1px);
+  animation-delay: 300ms;
+}
+.cake-box-left {
+  left: 0;
+  transform-origin: left;
+  --fold: rotateY(-99deg);
+  clip-path: polygon(0 0, 100% 25%, 100% 75%, 0 100%);
+  border-right: 2px solid #cfaaa5;
+  background: linear-gradient(112deg, #eedbd4, #fbf4e9 74%, #f1dfd7);
+}
+.cake-box-right {
+  right: 0;
+  transform-origin: right;
+  --fold: rotateY(99deg);
+  clip-path: polygon(0 25%, 100% 0, 100% 100%, 0 75%);
+  background: linear-gradient(248deg, #eedbd4, #fff7ec 74%, #ead1c9);
+}
+.cake-box-seal {
+  position: relative;
+  display: grid;
+  justify-items: center;
+  align-content: center;
+  gap: 5px;
+  width: clamp(140px, 20vw, 204px);
+  aspect-ratio: 1;
+  border: 4px double #ebc8b9;
+  border-radius: 50%;
+  background: radial-gradient(ellipse at 32% 15%, #873e57, var(--wine-deep));
+  box-shadow: 0 4px 13px #60203733;
+  color: var(--paper);
+  animation: box-unseal 410ms ease-in both;
+}
+.cake-box-seal span {
+  font: 400 clamp(1.38rem, 3vw, 2rem) / 1.1 var(--display);
+  letter-spacing: -.045em;
+}
+.cake-box-seal small {
+  font: 700 .55rem / 1.4 var(--body);
+  letter-spacing: .21em;
+  text-transform: uppercase;
+}
+.cake-box-seal .spark { margin-bottom: 2px; color: #ebc8b9; }
+@keyframes box-unseal {
+  0%, 48% { opacity: 1; transform: scale(1); }
+  100% { opacity: 0; transform: scale(1.085); }
+}
+@keyframes box-fold {
+  from { transform: none; }
+  to { transform: var(--fold); }
+}
+@keyframes box-finish {
+  0%, 94% { opacity: 1; }
+  100% { opacity: 0; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .cake-box-reveal { display: none; }
+}
