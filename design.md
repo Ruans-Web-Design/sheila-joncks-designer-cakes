@@ -11,4 +11,6 @@ The Testimonials and Contact pages invite all past customers to leave an honest 
 
 Analytics notice: compact paper-coloured panel with equally prominent choices, and a readable one-column privacy page. Browsing remains available without a choice.
 
-Homepage opening: an ivory cake box with a wine-coloured maker’s seal. The seal fades and four hinged paper flaps fold outward in perspective to reveal the actual homepage. Keep it under 1.5 seconds, once per tab session on direct homepage entry; skip for reduced motion or a page anchor, and dismiss immediately on interaction so navigation, enquiries and privacy controls stay accessible.
+Branding: use Sheila’s supplied floral cake and script wordmark. Reflow the original artwork into a horizontal lockup for the header and footer; use the original stacked arrangement on the cake-box seal and the cake illustration alone for the favicon. Keep the phone number as clickable text elsewhere on the site rather than baking it into the navigation logo.
+
+Homepage opening: an ivory cake box with Sheila’s logo on a round seal. The seal fades and four hinged paper flaps fold outward in perspective to reveal the actual homepage. Keep it under 1.5 seconds, once per tab session on direct homepage entry; skip for reduced motion or a page anchor, and dismiss immediately on interaction so navigation, enquiries and privacy controls stay accessible.

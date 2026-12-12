@@ -1,6 +1,6 @@
 import { useEffect, useState } from "react";
 import { useLocation } from "wouter";
-import { Spark } from "./cake-site";
+import { photo } from "./cake-site";
 
 const seenKey = "sheila-cake-box-seen";
 const reducedMotion = "(prefers-reduced-motion: reduce)";
@@ -59,9 +59,7 @@ export function CakeBoxReveal() {
         <div className="cake-box-flap cake-box-right" />
       </div>
       <div className="cake-box-seal">
-        <Spark />
-        <span>Sheila Jonck’s</span>
-        <small>Designer Cakes</small>
+        <img src={photo("sheila-logo")} alt="" width={430} height={479} />
       </div>
     </div>
   );

@@ -252,39 +252,17 @@ summary {
   gap: 23px;
 }
 .brand {
-  display: inline-flex;
-  align-items: center;
-  gap: 10px;
-  justify-self: start;
-  width: fit-content;
-  color: var(--wine);
-  text-decoration: none;
-}
-.brand-icon {
-  display: grid;
-  place-items: center;
-  width: 41px;
-  height: 41px;
-  border: 1px solid #cba4a9;
-  border-radius: 50%;
-}
-.brand-name,
-.brand-sub {
   display: block;
+  justify-self: start;
+  width: clamp(170px, 18vw, 224px);
+  flex: none;
 }
-.brand-name {
-  font-family: var(--display);
-  font-size: 1.43rem;
-  line-height: 1.07;
-  letter-spacing: -0.055em;
-  white-space: nowrap;
+.brand img {
+  width: 100%;
+  height: auto;
 }
-.brand-sub {
-  font-size: 0.56rem;
-  text-transform: uppercase;
-  letter-spacing: 0.23em;
-  font-weight: 700;
-  margin-top: 5px;
+.site-head .brand img {
+  mix-blend-mode: multiply;
 }
 .nav {
   display: flex;
@@ -731,11 +709,12 @@ summary {
   flex-direction: column;
   gap: 8px;
 }
-.footer .brand,
 .footer .eyebrow {
   color: #f4d8d9;
 }
 .footer .brand {
+  border: 1px solid #d9c4b8;
+  background: #fff;
   margin-bottom: 8px;
 }
 .footer .eyebrow {
@@ -1500,28 +1479,19 @@ summary {
 .cake-box-seal {
   position: relative;
   display: grid;
-  justify-items: center;
-  align-content: center;
-  gap: 5px;
+  place-items: center;
   width: clamp(140px, 20vw, 204px);
   aspect-ratio: 1;
-  border: 4px double #ebc8b9;
+  border: 4px double #c5a06b;
   border-radius: 50%;
-  background: radial-gradient(ellipse at 32% 15%, #873e57, var(--wine-deep));
+  background: #fff;
   box-shadow: 0 4px 13px #60203733;
-  color: var(--paper);
   animation: box-unseal 410ms ease-in both;
 }
-.cake-box-seal span {
-  font: 400 clamp(1.38rem, 3vw, 2rem) / 1.1 var(--display);
-  letter-spacing: -.045em;
+.cake-box-seal img {
+  width: 64%;
+  height: auto;
 }
-.cake-box-seal small {
-  font: 700 .55rem / 1.4 var(--body);
-  letter-spacing: .21em;
-  text-transform: uppercase;
-}
-.cake-box-seal .spark { margin-bottom: 2px; color: #ebc8b9; }
 @keyframes box-unseal {
   0%, 48% { opacity: 1; transform: scale(1); }
   100% { opacity: 0; transform: scale(1.085); }

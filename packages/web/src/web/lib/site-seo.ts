@@ -49,6 +49,7 @@ const bakery = {
   name: businessName,
   url: siteUrl,
   image,
+  logo: new URL("images/sheila-logo.webp", siteUrl).href,
   telephone: "+27 84 384 9297",
   foundingDate: "2000",
   founder,

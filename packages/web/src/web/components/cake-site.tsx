@@ -2,7 +2,6 @@ import { useEffect, useState, type ReactNode } from "react";
 import {
   ArrowRight,
   ArrowUpRight,
-  CakeSlice,
   MapPin,
   MessageSquareQuote,
   Menu,
@@ -154,13 +153,7 @@ export function Spark({ className = "" }: { className?: string }) {
 export function Brand() {
   return (
     <Link href="/" className="brand" aria-label="Sheila Jonck’s Designer Cakes home">
-      <span className="brand-icon">
-        <CakeSlice size={23} strokeWidth={1.35} />
-      </span>
-      <span>
-        <span className="brand-name">Sheila Jonck’s</span>
-        <span className="brand-sub">Designer Cakes</span>
-      </span>
+      <img src={photo("sheila-logo-horizontal")} alt="" width={630} height={180} />
     </Link>
   );
 }
