@@ -14,9 +14,9 @@ export default function Testimonials() {
     <>
       <Intro
         tag="Testimonials"
-        title="From the People"
-        italic="We Bake For."
-        copy="Read customer feedback and recommendations on Sheila’s public business profiles."
+        title="Sheila Jonck"
+        italic="Cake Reviews."
+        copy="Read reviews of Sheila Jonck’s Designer Cakes in George on Google and Facebook, or share your experience if you’ve ordered a cake."
       />
       <section className="wrap review-prompt">
         <GoogleReviewCard />

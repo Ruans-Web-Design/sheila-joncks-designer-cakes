@@ -37,9 +37,9 @@ export default function About() {
     <>
       <Intro
         tag="About the cake maker"
-        title="Designed by"
-        italic="Sheila."
-        copy="Sheila Jonck, founder and cake designer in George, Western Cape. She started the business in 2000."
+        title="Cake Designer"
+        italic="in George."
+        copy="Meet Sheila Jonck, who started her cake business in George, Western Cape, in 2000. See how she turns your ideas into a one-of-a-kind cake."
       />
       <section className="wrap section studio-inner about-story" aria-labelledby="sheila-story">
         <figure className="about-portfolio">

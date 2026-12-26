@@ -27,16 +27,16 @@ export default function Home() {
               <span /> Bespoke cakes · George, South Africa
             </p>
             <h1>
-              Custom Cakes for <em>Your Kind of Celebration.</em>
+              Custom Cakes <em>in George.</em>
             </h1>
             <p className="lede">
-              From a child’s favourite character to a big milestone, Sheila designs cakes around the
-              people you’re celebrating.
+              Sheila Jonck designs cakes for birthdays, matric farewells and milestones, from a
+              child’s favourite character to floral tiers for a big celebration.
             </p>
             <div className="actions">
               <Action href="/contact">Enquire about a cake</Action>
               <Action href="/gallery" secondary>
-                Explore the gallery
+                Browse cake designs
               </Action>
             </div>
             <p className="hero-location">

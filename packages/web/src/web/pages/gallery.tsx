@@ -16,9 +16,9 @@ export default function Gallery() {
     <>
       <Intro
         tag="The cake gallery"
-        title="Made to"
-        italic="Celebrate."
-        copy="Browse Sheila’s custom cakes, from sculpted characters and floral tiers to baptisms and milestone birthdays. Select any cake to see the full photo."
+        title="Birthday Cake Designs"
+        italic="& More."
+        copy="Browse Sheila’s cakes made in George, from kids’ character cakes and milestone birthdays to baptism cakes and floral tiers. Select any cake for the full photo."
       />
       <section className="wrap section gallery" aria-labelledby="cake-gallery">
         <h2 id="cake-gallery" className="sr-only">Browse Cake Designs</h2>

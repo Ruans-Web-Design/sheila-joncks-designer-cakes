@@ -35,8 +35,8 @@ export default function Contact() {
       <section className="wrap section contact-grid" aria-labelledby="contact-heading">
         <div className="contact-lead">
           <p className="eyebrow"><Spark /> Contact &amp; cake enquiries</p>
-          <h1 id="contact-heading">Let’s Talk <em>Cake.</em></h1>
-          <p>Tell Sheila what you have in mind for a custom quote.</p>
+          <h1 id="contact-heading">Get a Custom <em>Cake Quote.</em></h1>
+          <p>Planning a celebration in George? Tell Sheila your event date, guest count and cake ideas to ask about availability and pricing.</p>
         </div>
         <CakeEnquiryForm />
         <div className="contact-info">

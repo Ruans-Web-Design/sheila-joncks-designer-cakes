@@ -3,28 +3,28 @@ export const siteUrl = "https://ruans-web-design.github.io/sheila-joncks-designe
 
 export const pageSeo = {
   "/": {
-    title: `${businessName} | Custom Cakes in George`,
-    description: "Order a custom cake from Sheila Jonck in George, Western Cape. Explore designs for birthdays, matric farewells and milestones, or enquire on WhatsApp.",
+    title: "Custom Cakes in George, Western Cape | Sheila Jonck",
+    description: "Sheila Jonck makes custom cakes in George, Western Cape, for birthdays, matric farewells and other celebrations. Browse her designs or enquire on WhatsApp.",
   },
   "/about": {
-    title: `Meet Sheila, Cake Designer in George | ${businessName}`,
-    description: "Meet Sheila Jonck, who founded her custom cake business in George in 2000. See examples of her designs and learn how to enquire, get a quote and arrange delivery or collection.",
+    title: "Cake Designer in George | Meet Sheila Jonck",
+    description: "Meet Sheila Jonck, a cake designer in George since 2000. See how she turns your ideas into themed children’s cakes, floral tiers and milestone cakes.",
   },
   "/gallery": {
-    title: `Custom Cake Gallery | ${businessName}`,
-    description: "Browse Sheila Jonck’s cake portfolio in George, including woodland and character cakes, milestone birthdays, baptism cakes and floral tiers.",
+    title: "Birthday Cake Designs & Gallery | Sheila Jonck, George",
+    description: "Browse birthday cake designs by Sheila Jonck in George, from kids’ character cakes to 21st and 40th birthday cakes. See baptism cakes and floral tiers too.",
   },
   "/testimonials": {
-    title: `Customer Reviews | ${businessName}`,
-    description: "Find public reviews of Sheila Jonck’s Designer Cakes in George on Google and Facebook, or share feedback about a cake you ordered.",
+    title: "Sheila Jonck Cake Reviews | Google & Facebook",
+    description: "Find customer reviews of Sheila Jonck’s Designer Cakes in George on Google and Facebook. Already ordered a cake? Share an honest review of your experience.",
   },
   "/privacy": {
     title: `Privacy Policy | ${businessName}`,
-    description: "Learn how Sheila Jonck’s Designer Cakes handles optional website analytics and cake enquiries, and change your analytics preference.",
+    description: "Read Sheila Jonck’s website privacy policy. Learn how optional analytics work, what happens when you start a WhatsApp cake enquiry, and how to change your settings.",
   },
   "/contact": {
-    title: `Contact and Cake Enquiries | ${businessName}`,
-    description: "Ask Sheila Jonck about availability and a quote for a custom cake. Get in touch on WhatsApp or by phone to arrange delivery or collection.",
+    title: "Custom Cake Quote in George | Contact Sheila Jonck",
+    description: "Request a custom cake quote from Sheila Jonck in George. Share your date, guest count and design on WhatsApp, and ask about delivery or collection.",
   },
 };
 
