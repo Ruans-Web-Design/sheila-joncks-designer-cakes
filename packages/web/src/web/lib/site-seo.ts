@@ -95,7 +95,7 @@ export function getSeo(path: string) {
     schema: structuredData ? JSON.stringify(structuredData).replace(/</g, "\\u003c") : null,
     meta: [
       ["name", "description", description],
-      ["name", "robots", page ? null : "noindex"],
+      ["name", "robots", page ? "index, follow" : "noindex, follow"],
       ["property", "og:type", "website"],
       ["property", "og:site_name", businessName],
       ["property", "og:locale", "en_ZA"],
