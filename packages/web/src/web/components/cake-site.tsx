@@ -315,7 +315,7 @@ export function Layout({ children }: { children: ReactNode }) {
             <span>© {new Date().getFullYear()} Sheila Jonck’s Designer Cakes</span>
             <External
               className="footer-credit"
-              href="https://ruans-web-design.github.io/garden-route-digital/"
+              href="https://garden-route-digital.co.za/"
             >
               Created by Garden Route Digital
             </External>
