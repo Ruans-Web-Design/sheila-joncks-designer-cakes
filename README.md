@@ -1,8 +1,8 @@
 # Sheila Jonck’s Designer Cakes
 
-Five-page website preview for a custom cake business in George, South Africa.
+A website for a custom cake business in George, South Africa.
 
-**GitHub Pages:** https://ruans-web-design.github.io/sheila-joncks-designer-cakes/
+**GitHub Pages:** https://gardenroutedigital.github.io/sheila-joncks-designer-cakes/
 
 ## Development
 

@@ -1,5 +1,5 @@
 const businessName = "Sheila Jonck’s Designer Cakes";
-export const siteUrl = "https://ruans-web-design.github.io/sheila-joncks-designer-cakes/";
+export const siteUrl = "https://gardenroutedigital.github.io/sheila-joncks-designer-cakes/";
 
 export const pageSeo = {
   "/": {
